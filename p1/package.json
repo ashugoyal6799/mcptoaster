@@ -1,0 +1,14 @@
+{
+  "name": "mcp-booklist-server",
+  "version": "1.0.0",
+  "description": "A basic MCP server that manages a book list",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0"
+  }
+}
